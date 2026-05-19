@@ -1,0 +1,421 @@
+.dashboard-container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+  padding-bottom: 100px;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-top: 16px;
+}
+
+.dashboard-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.header-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.header-btn:hover {
+  color: var(--primary-color);
+}
+
+/* SUDS Card */
+.suds-card {
+  background: linear-gradient(135deg, var(--primary-color) 0%, #7c3aed 100%);
+  color: white;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.suds-content {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.suds-indicator {
+  flex-shrink: 0;
+}
+
+.suds-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid white;
+}
+
+.suds-score {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.suds-max {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.suds-info {
+  flex: 1;
+}
+
+.suds-info h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.suds-description {
+  font-size: 14px;
+  margin-bottom: 12px;
+  opacity: 0.95;
+  line-height: 1.4;
+}
+
+.suds-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.suds-slider {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.3);
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+.suds-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.suds-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.suds-btn {
+  min-width: 40px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  color: var(--primary-color);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+}
+
+.suds-btn:hover:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.suds-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.suds-btn:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Mission Card */
+.mission-card {
+  background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%);
+  color: white;
+  margin-bottom: 16px;
+}
+
+.mission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.mission-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.mission-count {
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mission-content h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.mission-meta {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  justify-content: space-between;
+}
+
+.difficulty {
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(255, 255, 255, 0.3);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.difficulty-easy {
+  background-color: rgba(16, 185, 129, 0.3);
+}
+
+.difficulty-medium {
+  background-color: rgba(245, 158, 11, 0.3);
+}
+
+.difficulty-hard {
+  background-color: rgba(239, 68, 68, 0.3);
+}
+
+.mission-time {
+  opacity: 0.95;
+}
+
+.mission-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.mission-actions .btn {
+  flex: 1;
+  justify-content: center;
+  font-size: 13px;
+  padding: 8px 12px;
+}
+
+.mission-actions .btn-primary {
+  background-color: white;
+  color: #0ea5e9;
+}
+
+.mission-actions .btn-primary:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.mission-actions .btn-outline {
+  border-color: white;
+  color: white;
+}
+
+/* Progress Card */
+.progress-card {
+  margin-bottom: 16px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.progress-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.progress-percentage {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background-color: var(--border-light);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-color) 0%, #7c3aed 100%);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progress-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.progress-item {
+  background-color: var(--neutral-light);
+  padding: 12px;
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.progress-item span {
+  display: block;
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.progress-item strong {
+  display: block;
+  font-size: 16px;
+  color: var(--primary-color);
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stat-card {
+  background-color: #f3f4f6;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  border: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stat-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+/* Quick Actions */
+.quick-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.action-btn {
+  background-color: #f3f4f6;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.action-btn svg {
+  color: var(--primary-color);
+}
+
+.action-btn:hover {
+  background-color: var(--neutral-light);
+  border-color: var(--primary-color);
+}
+
+/* Motivation Card */
+.motivation-card {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  color: white;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  text-align: center;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+  .dashboard-container {
+    padding: 12px;
+    padding-bottom: 100px;
+  }
+
+  .suds-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .suds-circle {
+    margin: 0 auto;
+  }
+
+  .mission-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
